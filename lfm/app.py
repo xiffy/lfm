@@ -87,6 +87,16 @@ def loved_tracks(user):
                     "Cache-Control": "max-age=600",
                 },
             )
+        elif response.status_code == 403:
+            context = {"user": user, "type": "recent", "message": json["message"]}
+            return (
+                render_template("the_end.html", context=context),
+                200,
+                {
+                    "Content-type": "text/xml; charset=utf-8",
+                    "Cache-Control": "max-age=600",
+                },
+            )
         else:
             abort(response.status_code)
     except ValueError:
@@ -122,6 +132,16 @@ def toptracks(user):
                     "Cache-Control": "max-age=600",
                 },
             )
+        elif response.status_code == 403:
+            context = {"user": user, "type": "recent", "message": json["message"]}
+            return (
+                render_template("the_end.html", context=context),
+                200,
+                {
+                    "Content-type": "text/xml; charset=utf-8",
+                    "Cache-Control": "max-age=600",
+                },
+            )
         else:
             return json
     except ValueError:
@@ -151,6 +171,16 @@ def topartists(user):
             }
             return (
                 render_template("topartists.html", context=context),
+                200,
+                {
+                    "Content-type": "text/xml; charset=utf-8",
+                    "Cache-Control": "max-age=600",
+                },
+            )
+        elif response.status_code == 403:
+            context = {"user": user, "type": "recent", "message": json["message"]}
+            return (
+                render_template("the_end.html", context=context),
                 200,
                 {
                     "Content-type": "text/xml; charset=utf-8",
@@ -197,6 +227,16 @@ def get_weeklytracks(user):
             }
             return (
                 render_template("weekly.html", context=context),
+                200,
+                {
+                    "Content-type": "text/xml; charset=utf-8",
+                    "Cache-Control": "max-age=600",
+                },
+            )
+        elif response.status_code == 403:
+            context = {"user": user, "type": "recent", "message": json["message"]}
+            return (
+                render_template("the_end.html", context=context),
                 200,
                 {
                     "Content-type": "text/xml; charset=utf-8",
