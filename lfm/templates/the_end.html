@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:lfm="https://www.last.fm/api">
+	<channel>
+		<title>{{context.user}} - the end</title>
+        <lastBuildDate>{{ ''|rfc822_date() }}</lastBuildDate>
+        <language>en</language>
+		<link>https://www.last.fm/user/{{context.user}}/library</link>
+        <description>
+            Last.fm disabled (almost) all API access, unless you have a PRO account.
+        </description>
+        <generator> https://github.com/xiffy/lfm </generator>
+
+            <item>
+                <title>The Doors - The End</title>
+                <pubDate>{{ ''|rfc822_date() }}</pubDate>
+                <link>https://lfm.xiffy.nl/</link>
+                <guid isPermaLink='false'>https://lfm.xiffy.nl/</guid>
+                <description><![CDATA[{{ context.message }} <br><em>Last.fm killed this service</em>. Sorry to see you go. Stay tuned, maybe i'll build something new.]]></description>
+            </item>
+    </channel>
+</rss>

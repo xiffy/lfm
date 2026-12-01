@@ -50,6 +50,16 @@ def recent_tracks(user):
                     "Cache-Control": "max-age=600",
                 },
             )
+        elif response.status_code == 403:
+            context = {"user": user, "type": "recent", "message": json["message"]}
+            return (
+                render_template("the_end.html", context=context),
+                200,
+                {
+                    "Content-type": "text/xml; charset=utf-8",
+                    "Cache-Control": "max-age=600",
+                },
+            )
         else:
             abort(response.status_code)
     except ValueError:
