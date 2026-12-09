@@ -19,4 +19,6 @@ You know the drill;
 # start.sh
 ```
 Open a browser to http://localhost:5000/
+
+As of 2026 dec 1 you need a Last.fm PRO account to get a usable API-key. As a result, to use this software locally you need a PRO account on Last.fm
   
