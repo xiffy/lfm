@@ -1,3 +1,5 @@
+black
+blackdaemon
 certifi==2023.11.17
 chardet==5.2.0
 charset-normalizer==3.3.2

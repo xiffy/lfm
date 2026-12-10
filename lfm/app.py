@@ -47,7 +47,7 @@ def recent_tracks(user):
                 200,
                 {
                     "Content-type": "text/xml; charset=utf-8",
-                    "Cache-Control": "max-age=600",
+                    "Cache-Control": "max-age=180",
                 },
             )
         elif response.status_code == 403:
@@ -57,7 +57,7 @@ def recent_tracks(user):
                 200,
                 {
                     "Content-type": "text/xml; charset=utf-8",
-                    "Cache-Control": "max-age=600",
+                    "Cache-Control": "max-age=180",
                 },
             )
         else:
@@ -84,7 +84,7 @@ def loved_tracks(user):
                 200,
                 {
                     "Content-type": "text/xml; charset=utf-8",
-                    "Cache-Control": "max-age=600",
+                    "Cache-Control": "max-age=180",
                 },
             )
         elif response.status_code == 403:
@@ -94,7 +94,7 @@ def loved_tracks(user):
                 200,
                 {
                     "Content-type": "text/xml; charset=utf-8",
-                    "Cache-Control": "max-age=600",
+                    "Cache-Control": "max-age=180",
                 },
             )
         else:
@@ -129,7 +129,7 @@ def toptracks(user):
                 200,
                 {
                     "Content-type": "text/xml; charset=utf-8",
-                    "Cache-Control": "max-age=600",
+                    "Cache-Control": "max-age=180",
                 },
             )
         elif response.status_code == 403:
@@ -139,7 +139,7 @@ def toptracks(user):
                 200,
                 {
                     "Content-type": "text/xml; charset=utf-8",
-                    "Cache-Control": "max-age=600",
+                    "Cache-Control": "max-age=180",
                 },
             )
         else:
@@ -174,7 +174,7 @@ def topartists(user):
                 200,
                 {
                     "Content-type": "text/xml; charset=utf-8",
-                    "Cache-Control": "max-age=600",
+                    "Cache-Control": "max-age=180",
                 },
             )
         elif response.status_code == 403:
@@ -184,7 +184,7 @@ def topartists(user):
                 200,
                 {
                     "Content-type": "text/xml; charset=utf-8",
-                    "Cache-Control": "max-age=600",
+                    "Cache-Control": "max-age=180",
                 },
             )
         else:
@@ -230,7 +230,7 @@ def get_weeklytracks(user):
                 200,
                 {
                     "Content-type": "text/xml; charset=utf-8",
-                    "Cache-Control": "max-age=600",
+                    "Cache-Control": "max-age=180",
                 },
             )
         elif response.status_code == 403:
@@ -240,7 +240,7 @@ def get_weeklytracks(user):
                 200,
                 {
                     "Content-type": "text/xml; charset=utf-8",
-                    "Cache-Control": "max-age=600",
+                    "Cache-Control": "max-age=180",
                 },
             )
         else:
@@ -272,7 +272,7 @@ def get_recommended_tracks(user, as_json):
                     200,
                     {
                         "Content-type": "text/xml; charset=utf-8",
-                        "Cache-Control": "max-age=600",
+                        "Cache-Control": "max-age=180",
                     },
                 )
             else:
